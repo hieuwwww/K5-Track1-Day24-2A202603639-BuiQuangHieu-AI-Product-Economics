@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Bùi Quang Hiếu
+- Mã học viên: 2A202603639
+- Lớp: AI20K K5 · Track 1
+- Sản phẩm AI: TinMạch AI – Voice AI (P-068) giúp người bận rộn hỏi tin tiếng Việt; một việc là xử lý một câu hỏi bằng giọng nói và đọc câu trả lời có nguồn thành tiếng.
+- Nguồn số liệu: Dự án của nhóm (P-068); giá tham khảo và giả định được tách riêng trong [bản đối chiếu TinMạch](ngay-24/doi-chieu-tinmach.md).
 
 | Phần | Ở đâu |
 |---|---|
